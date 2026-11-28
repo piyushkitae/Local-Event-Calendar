@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Local Event Calendar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+    <main class="auth-layout"><a class="brand auth-brand" href="index.html"><span class="brand-mark">L</span><span>Local
+                Event Calendar</span></a>
+        <section class="auth-card">
+            <p class="eyebrow">Join the community</p>
+            <h1>Create your account</h1>
+            <p class="auth-note">This is a frontend-only college project. Your information stays in this browser.</p>
+            <form id="register-form" class="form-stack"><label>Your name<input id="register-name" type="text" required
+                        minlength="2" placeholder="Your full name"></label><label>Email<input id="register-email"
+                        type="email" required placeholder="you@example.com"></label><label>Password<input
+                        id="register-password" type="password" required minlength="4"
+                        placeholder="At least 4 characters"></label>
+                <p class="form-message" id="register-message" aria-live="polite"></p><button class="button"
+                    type="submit">Create account</button>
+            </form>
+            <p class="form-switch">Already have an account? <a href="login.html">Log in</a></p>
+        </section>
+    </main>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>
