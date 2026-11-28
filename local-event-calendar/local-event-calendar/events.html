@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse local events.">
+    <title>Explore Events | Local Event Calendar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="brand" href="index.html"><span class="brand-mark">L</span><span>Local Event Calendar</span></a>
+            <button class="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+            <div class="nav-links">
+                <a href="index.html">Home</a><a class="active" href="events.html">Explore Events</a><a
+                    href="dashboard.html">My Dashboard</a><a href="login.html" class="login-link">Log in</a><a
+                    href="register.html" class="button button-small">Get started</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="events-hero">
+            <div class="container">
+                <p class="eyebrow">Explore your community</p>
+                <h1>Find an event for <span>every mood.</span></h1>
+                <p>Browse what is happening nearby, then make a plan.</p>
+            </div>
+        </section>
+
+        <section class="events-section">
+            <div class="container">
+                <form class="filters" id="event-filters">
+                    <div class="filter-search"><label class="sr-only" for="event-search">Search events</label><input
+                            id="event-search" type="search" placeholder="Search by event name or organizer"></div>
+                    <select id="category-filter" aria-label="Filter by category">
+                        <option value="">All categories</option>
+                        <option value="Music">Music</option>
+                        <option value="Workshop">Workshops</option>
+                        <option value="Sports">Sports</option>
+                        <option value="Food">Food & drink</option>
+                        <option value="Arts">Arts & culture</option>
+                        <option value="Community">Community</option>
+                    </select>
+                    <select id="location-filter" aria-label="Filter by location">
+                        <option value="">All locations</option>
+                        <option value="Downtown">Downtown</option>
+                        <option value="West End">West End</option>
+                        <option value="Old Town">Old Town</option>
+                        <option value="Greenway">Greenway</option>
+                    </select>
+                    <button class="button" type="submit">Search</button>
+                    <button class="reset-button" id="reset-filters" type="button">Reset</button>
+                </form>
+                <div class="results-heading">
+                    <p id="results-message">Showing all upcoming events</p><span id="event-count"></span>
+                </div>
+                <div class="event-grid results-grid" id="events-list"></div>
+                <div class="empty-state" id="empty-state" hidden><span>⌕</span>
+                    <h2>No events found</h2>
+                    <p>Try a different search word or clear your filters.</p><button class="button button-outline"
+                        type="button" id="empty-reset">Show all events</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-bottom"><span>© 2026 Local Event Calendar</span><span>Built for community
+                connection.</span></div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/events.js"></script>
+</body>
+
+</html>

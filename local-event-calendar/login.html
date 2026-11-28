@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in | Local Event Calendar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+    <main class="auth-layout"><a class="brand auth-brand" href="index.html"><span class="brand-mark">L</span><span>Local
+                Event Calendar</span></a>
+        <section class="auth-card">
+            <p class="eyebrow">Welcome back</p>
+            <h1>Log in to your account</h1>
+            <p class="auth-note">Frontend demonstration only — do not use a real password.</p>
+            <form id="login-form" class="form-stack"><label>Email<input id="login-email" type="email" required
+                        placeholder="you@example.com"></label><label>Password<input id="login-password" type="password"
+                        required minlength="4" placeholder="Enter your password"></label>
+                <p class="form-message" id="login-message" aria-live="polite"></p><button class="button"
+                    type="submit">Log in</button>
+            </form>
+            <p class="form-switch">New here? <a href="register.html">Create an account</a></p>
+            <p class="demo-access">Demo admin: <strong>admin@local.com</strong> / <strong>admin123</strong></p>
+        </section>
+    </main>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

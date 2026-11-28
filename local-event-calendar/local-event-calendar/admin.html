@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Local Event Calendar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar container"><a class="brand" href="index.html"><span class="brand-mark">L</span><span>Local
+                    Event Calendar</span></a><button class="menu-button" type="button" aria-label="Open navigation menu"
+                aria-expanded="false">☰</button>
+            <div class="nav-links"><a href="index.html">Home</a><a href="events.html">Explore Events</a><a
+                    href="dashboard.html">My Dashboard</a><a href="login.html">Log in</a></div>
+        </nav>
+    </header>
+    <main class="dashboard-page">
+        <div class="container">
+            <div class="dashboard-heading">
+                <div>
+                    <p class="eyebrow">Demo admin area</p>
+                    <h1>Admin dashboard</h1>
+                    <p>Review submitted events and view simple platform statistics.</p>
+                </div><a class="button button-outline" href="events.html">View public events</a>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card"><span>Total events</span><strong id="admin-total">6</strong></div>
+                <div class="stat-card"><span>Pending events</span><strong id="admin-pending">0</strong></div>
+                <div class="stat-card"><span>Approved events</span><strong id="admin-approved">6</strong></div>
+                <div class="stat-card"><span>Registered users</span><strong id="admin-users">0</strong></div>
+            </div>
+            <section class="panel">
+                <div class="panel-heading">
+                    <h2>Submitted events</h2><span class="status status-pending">Review queue</span>
+                </div>
+                <div id="admin-events" class="admin-events">
+                    <p class="empty-copy">No user-created events are waiting for review.</p>
+                </div>
+            </section>
+            <section class="reports-panel">
+                <div>
+                    <p class="eyebrow">Reports</p>
+                    <h2>Events by category</h2>
+                    <p>These simple bars show the current event distribution.</p>
+                </div>
+                <div class="report-bars">
+                    <div><span>Music</span><i style="width:75%"></i><b>3</b></div>
+                    <div><span>Workshops</span><i style="width:55%"></i><b>2</b></div>
+                    <div><span>Community</span><i style="width:35%"></i><b>1</b></div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>
